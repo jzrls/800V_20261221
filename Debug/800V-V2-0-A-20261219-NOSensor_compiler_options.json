@@ -1,0 +1,1629 @@
+{
+  "childCategoryIds": [
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.PROCESSOR",
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.BASICOPT",
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.INCLUDES",
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.PERFORMANCE",
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.DEFINES",
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.ADVANCED"
+  ],
+  "optionCategoryIndex": {
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.PROCESSOR": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.PROCESSOR",
+      "name": "Processor Options",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "optionIds": [
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SILICON_VERSION",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.LARGE_MEMORY_MODEL",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.UNIFIED_MEMORY",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CLA_SUPPORT",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FLOAT_SUPPORT",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.IDIV_SUPPORT",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ISR_SAVE_VCU_REGS",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.TMU_SUPPORT",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.VCU_SUPPORT"
+      ]
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.BASICOPT": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.BASICOPT",
+      "name": "Optimization",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "optionIds": [
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OPT_LEVEL",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OPT_FOR_SPEED",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FP_MODE",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FP_REASSOC"
+      ]
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.INCLUDES": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.INCLUDES",
+      "name": "Include Options",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "optionIds": [
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.INCLUDE_PATH",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREINCLUDE"
+      ]
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.PERFORMANCE": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.PERFORMANCE",
+      "name": "Performance Advisor",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "optionIds": [
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ADVICE__PERFORMANCE"
+      ]
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.DEFINES": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.DEFINES",
+      "name": "Predefined Symbols",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "optionIds": [
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DEFINE",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.UNDEFINE"
+      ]
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.SYMDEBUG": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.SYMDEBUG",
+      "name": "Advanced Debug Options",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "optionIds": [
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DEBUGGING_MODEL",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SYMDEBUG__DWARF_VERSION"
+      ]
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.PARSER": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.PARSER",
+      "name": "Language Options",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "optionIds": [
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.C_DIALECT",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.C___DIALECT",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.LANGUAGE_MODE",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.EXCEPTIONS",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.RTTI",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CPP_DEFAULT",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.EXTERN_C_CAN_THROW",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FLOAT_OPERATIONS_ALLOWED",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CLA_DEFAULT",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PENDING_INSTANTIATIONS",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PRINTF_SUPPORT",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.STATIC_TEMPLATE_INSTANTIATION"
+      ]
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.PREPROC": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.PREPROC",
+      "name": "Parser Preprocessing Options",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "optionIds": [
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_MODE",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_ONLY",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_WITH_COMMENT",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_WITH_COMPILE",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_WITH_LINE",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_DEPENDENCY",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_INCLUDES",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_MACROS"
+      ]
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.PDIAG": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.PDIAG",
+      "name": "Diagnostic Options",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "optionIds": [
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DIAG_ERROR",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DIAG_REMARK",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DIAG_SUPPRESS",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DIAG_WARNING",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DIAG_WRAP",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DISPLAY_ERROR_NUMBER",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.EMIT_WARNINGS_AS_ERRORS",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ISSUE_REMARKS",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.NO_WARNINGS",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SET_ERROR_LIMIT",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.VERBOSE_DIAGNOSTICS",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.QUIET_LEVEL"
+      ]
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.MODEL": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.MODEL",
+      "name": "Runtime Model Options",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "optionIds": [
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_FUNC_SUBSECTIONS",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_DATA_SUBSECTIONS",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ABI",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CLA_BACKGROUND_TASK",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CLA_SIGNED_COMPARE_WORKAROUND",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.NO_RPT",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PROTECT_VOLATILE",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.RAMFUNC",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.RPT_THRESHOLD",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SILICON_ERRATA_FPU1_WORKAROUND"
+      ]
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.OPTIM": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.OPTIM",
+      "name": "Advanced Optimizations",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "optionIds": [
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SAT_REASSOC",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PROGRAM_LEVEL_COMPILE",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CALL_ASSUMPTIONS",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.AUTO_INLINE",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DISABLE_INLINING",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OPT_FOR_SPACE",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ALIASED_VARIABLES"
+      ]
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.HOOK": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.HOOK",
+      "name": "Entry/Exit Hook Options",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "optionIds": [
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ENTRY_HOOK",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.EXIT_HOOK",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ENTRY_PARM",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.EXIT_PARM",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.REMOVE_HOOKS_WHEN_INLINING"
+      ]
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.FEEDBACK": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.FEEDBACK",
+      "name": "Feedback and Analysis Options",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "optionIds": [
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_PROFILE_INFO",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ANALYZE",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ANALYZE_ONLY",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.USE_PROFILE_INFO"
+      ]
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.LIB": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.LIB",
+      "name": "Library Function Assumptions",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "optionIds": []
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.ASM": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.ASM",
+      "name": "Assembler Options",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "optionIds": [
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.KEEP_ASM",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ASM_LISTING",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SOURCE_INTERLIST",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ASM_DEFINE",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ASM_UNDEFINE",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ASM_CROSS_REFERENCE_LISTING",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ASM_DEPENDENCY",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FLASH_PREFETCH_WARN",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_ASM"
+      ]
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.FILE": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.FILE",
+      "name": "File Type Specifier",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "optionIds": [
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ASM_FILE",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.C_FILE",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CPP_FILE",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OBJ_FILE"
+      ]
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.DIRECTORY": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.DIRECTORY",
+      "name": "Directory Specifier",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "optionIds": [
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DIRECTORY_MODE",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ASM_DIRECTORY",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.LIST_DIRECTORY",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OBJ_DIRECTORY",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OUTPUT_FILE",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PP_DIRECTORY",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.TEMP_DIRECTORY"
+      ]
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.FILEEXT": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.FILEEXT",
+      "name": "Default File Extensions",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "optionIds": [
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ASM_EXTENSION",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.C_EXTENSION",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CPP_EXTENSION",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.LISTING_EXTENSION",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OBJ_EXTENSION"
+      ]
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.CMDFILES": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.CMDFILES",
+      "name": "Command Files",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "optionIds": [
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CMD_FILE"
+      ]
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.MISRA": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.MISRA",
+      "name": "MISRA-C:2004",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "optionIds": [
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CHECK_MISRA",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.MISRA_ADVISORY",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.MISRA_REQUIRED"
+      ]
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.AUX": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.AUX",
+      "name": "Supplemental Information",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "optionIds": [
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_CROSS_REFERENCE_LISTING",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_OPT_INFO",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_PREPROCESSOR_LISTING",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SECTION_SIZES"
+      ]
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.MISC": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.MISC",
+      "name": "Miscellaneous",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "optionIds": [
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PARALLEL"
+      ]
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.ADVANCED": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.ADVANCED",
+      "name": "Advanced Options",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "childCategoryIds": [
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.SYMDEBUG",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.PARSER",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.PREPROC",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.PDIAG",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.MODEL",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.OPTIM",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.HOOK",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.FEEDBACK",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.LIB",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.ASM",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.FILE",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.DIRECTORY",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.FILEEXT",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.CMDFILES",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.MISRA",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.AUX",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.cat.compilerID.MISC"
+      ],
+      "optionIds": []
+    }
+  },
+  "optionIndex": {
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SILICON_VERSION": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SILICON_VERSION",
+      "name": "Processor version (--silicon_version, -v)",
+      "type": 1,
+      "tooltip": "Aliases: --silicon_version, -v<BODY>Processor version.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SILICON_VERSION.28"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SILICON_VERSION._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SILICON_VERSION.28": "28"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.LARGE_MEMORY_MODEL": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.LARGE_MEMORY_MODEL",
+      "name": "Option deprecated, set by default (--large_memory_model, -ml)",
+      "type": 0,
+      "tooltip": "Aliases: --large_memory_model, -ml<BODY>Option deprecated, set by default.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": true
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.UNIFIED_MEMORY": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.UNIFIED_MEMORY",
+      "name": "Unified memory (--unified_memory, -mt)",
+      "type": 0,
+      "tooltip": "Aliases: --unified_memory, -mt<BODY>Unified memory.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": true
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CLA_SUPPORT": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CLA_SUPPORT",
+      "name": "Specify CLA support (--cla_support)",
+      "type": 1,
+      "tooltip": "Aliases: --cla_support<BODY>This option can be used to specify how CLA support is provided.<ITEM>cla0 - target has CLA support from device type 0.<ITEM>cla1 - target has CLA support from device type 1 cla2 - target has CLA support from device type 2.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CLA_SUPPORT._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CLA_SUPPORT._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CLA_SUPPORT.cla0": "cla0",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CLA_SUPPORT.cla1": "cla1",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CLA_SUPPORT.cla2": "cla2"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FLOAT_SUPPORT": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FLOAT_SUPPORT",
+      "name": "Specify floating point support (--float_support)",
+      "type": 1,
+      "tooltip": "Aliases: --float_support<BODY>This option can be used to specify how the floating point support is provided.<ITEM>fpu32 - target has 32-bit hardware floating point unit.<ITEM>fpu64 - target has 64-bit hardware floating point unit.<ITEM>softlib - no hardware floating point support, use RTS routines.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FLOAT_SUPPORT.fpu32"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FLOAT_SUPPORT._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FLOAT_SUPPORT.fpu32": "fpu32",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FLOAT_SUPPORT.fpu64": "fpu64",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FLOAT_SUPPORT.softlib": "softlib"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.IDIV_SUPPORT": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.IDIV_SUPPORT",
+      "name": "Specify support for enhanced integer divison (--idiv_support)",
+      "type": 1,
+      "tooltip": "Aliases: --idiv_support<BODY>When set to a value other than 'none', instructs the compiler to utilize a specialized instruction set extension to perform basic integer division and modulo operations more quickly, as well as enabling access to division intrinsics in stdlib.h.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.IDIV_SUPPORT._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.IDIV_SUPPORT._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.IDIV_SUPPORT.none": "none",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.IDIV_SUPPORT.idiv0": "idiv0"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ISR_SAVE_VCU_REGS": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ISR_SAVE_VCU_REGS",
+      "name": "Specify VCU register save/restore for interrupts (--isr_save_vcu_regs)",
+      "type": 1,
+      "tooltip": "Aliases: --isr_save_vcu_regs<BODY>Enable all interrupts to save/restore VCU registers. Requires option --vcu_support.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ISR_SAVE_VCU_REGS._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ISR_SAVE_VCU_REGS._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ISR_SAVE_VCU_REGS.on": "on",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ISR_SAVE_VCU_REGS.off": "off"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.TMU_SUPPORT": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.TMU_SUPPORT",
+      "name": "Specify TMU support (--tmu_support)",
+      "type": 1,
+      "tooltip": "Aliases: --tmu_support<BODY>This option can be used to specify how TMU support is provided. tmu0 - target has TMU support for device type 0 tmu1 - target has TMU support for device types 0 and 1.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.TMU_SUPPORT._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.TMU_SUPPORT._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.TMU_SUPPORT.tmu0": "tmu0",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.TMU_SUPPORT.tmu1": "tmu1"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.VCU_SUPPORT": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.VCU_SUPPORT",
+      "name": "Specify VCU support (--vcu_support)",
+      "type": 1,
+      "tooltip": "Aliases: --vcu_support<BODY>This option can be used to specify how VCU support is provided.<ITEM>vcu0 - target has VCU support from device type 0.<ITEM>vcu2 - target has VCU support from device type 2.<ITEM>vcrc - target has VCU support from VCRC device.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.VCU_SUPPORT._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.VCU_SUPPORT._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.VCU_SUPPORT.vcu0": "vcu0",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.VCU_SUPPORT.vcu2": "vcu2",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.VCU_SUPPORT.vcrc": "vcrc"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OPT_LEVEL": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OPT_LEVEL",
+      "name": "Optimization level (--opt_level, -O)",
+      "type": 1,
+      "tooltip": "Aliases: --opt_level, -O<BODY>Set compiler optimization level.<ITEM>Level 0 includes register optimizations. Level 1 adds local optimizations. Level 2 further adds global optimizations. Level 3 further adds interprocedure optimizations. Level 4 adds whole program optimizations. Level 4 must be passed to the linker for the optimizations to take affect.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OPT_LEVEL._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OPT_LEVEL._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OPT_LEVEL.off": "off",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OPT_LEVEL.0": "0 - Register Optimizations",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OPT_LEVEL.1": "1 - Local Optimizations",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OPT_LEVEL.2": "2 - Global Optimizations",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OPT_LEVEL.3": "3 - Interprocedure Optimizations",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OPT_LEVEL.4": "4 - Whole Program Optimizations"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OPT_FOR_SPEED": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OPT_FOR_SPEED",
+      "name": "Speed vs. size trade-offs (--opt_for_speed, -mf)",
+      "type": 1,
+      "tooltip": "Aliases: --opt_for_speed, -mf<BODY>Control speed vs. size trade-offs in optimization. A value of 5 indicates fully optimizing for speed with a potentially large code size penalty, while a value of 0 indicates fully optimizing for size. Values between 0 and 5 indicate trade-offs between the two extremes.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OPT_FOR_SPEED._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OPT_FOR_SPEED._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OPT_FOR_SPEED.0": "0 (size)",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OPT_FOR_SPEED.1": "1",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OPT_FOR_SPEED.2": "2",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OPT_FOR_SPEED.3": "3",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OPT_FOR_SPEED.4": "4",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OPT_FOR_SPEED.5": "5 (speed)"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FP_MODE": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FP_MODE",
+      "name": "Floating Point mode (--fp_mode)",
+      "type": 1,
+      "tooltip": "Aliases: --fp_mode<BODY>Specify a floating point mode. In relaxed mode, hardware instructions may replace floating point library calls when available. This behavior is not ISO conformant, but results in faster/smaller code, with some loss in accuracy.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FP_MODE._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FP_MODE._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FP_MODE.relaxed": "relaxed",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FP_MODE.strict": "strict"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FP_REASSOC": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FP_REASSOC",
+      "name": "Allow reassociation of FP arithmetic (--fp_reassoc)",
+      "type": 1,
+      "tooltip": "Aliases: --fp_reassoc<BODY>Set to on to allow reassociation of floating point arithmetic even in cases where the reassociation will result in a slightly different answer.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FP_REASSOC._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FP_REASSOC._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FP_REASSOC.on": "on",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FP_REASSOC.off": "off"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.INCLUDE_PATH": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.INCLUDE_PATH",
+      "name": "Add dir to #include search path (--include_path, -I)",
+      "type": 3,
+      "tooltip": "Aliases: --include_path, -I<BODY>Add the specified dir(ectory) to the #include file search path list.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "browseType": 2,
+      "browseFilterPath": "${CG_TOOL_ROOT}/include",
+      "value": [
+        {
+          "raw": "${PROJECT_ROOT}",
+          "expanded": "E:/WXL/800V/20261210/WS/800V-V2-0-A-20261219-NOSensor"
+        },
+        {
+          "raw": "${workspace_loc:/${ProjName}/BSW}",
+          "expanded": "E:\\WXL\\800V\\20261210\\WS\\800V-V2-0-A-20261219-NOSensor\\BSW"
+        },
+        {
+          "raw": "${workspace_loc:/${ProjName}/ASW}",
+          "expanded": "E:\\WXL\\800V\\20261210\\WS\\800V-V2-0-A-20261219-NOSensor\\ASW"
+        },
+        {
+          "raw": "${workspace_loc:/${ProjName}/BSW/Algorithm}",
+          "expanded": "E:\\WXL\\800V\\20261210\\WS\\800V-V2-0-A-20261219-NOSensor\\BSW\\Algorithm"
+        },
+        {
+          "raw": "${workspace_loc:/${ProjName}/BSW/BSP}",
+          "expanded": "E:\\WXL\\800V\\20261210\\WS\\800V-V2-0-A-20261219-NOSensor\\BSW\\BSP"
+        },
+        {
+          "raw": "${workspace_loc:/${ProjName}/MotorCtrl}",
+          "expanded": "E:\\WXL\\800V\\20261210\\WS\\800V-V2-0-A-20261219-NOSensor\\MotorCtrl"
+        },
+        {
+          "raw": "${workspace_loc:/${ProjName}/lib}",
+          "expanded": "E:\\WXL\\800V\\20261210\\WS\\800V-V2-0-A-20261219-NOSensor\\lib"
+        },
+        {
+          "raw": "${CG_TOOL_ROOT}/include",
+          "expanded": "C:/ti/ccs1010/ccs/tools/compiler/ti-cgt-c2000_20.2.1.LTS/include"
+        },
+        {
+          "raw": "${workspace_loc:/${ProjName}/include}",
+          "expanded": "E:\\WXL\\800V\\20261210\\WS\\800V-V2-0-A-20261219-NOSensor\\include"
+        }
+      ]
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREINCLUDE": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREINCLUDE",
+      "name": "Specify a preinclude file (--preinclude)",
+      "type": 3,
+      "tooltip": "Aliases: --preinclude<BODY>Include the source code of the indicated file at the beginning of the compilation. This can be used to establish standard macro definitions, etc. The file name is searched for in the directories on the include search list. The files are processed in the order in which they were specified.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "browseType": 1,
+      "browseFilterPath": "${PROJECT_ROOT}",
+      "value": []
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ADVICE__PERFORMANCE": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ADVICE__PERFORMANCE",
+      "name": "Provide advice on optimization techniques (--advice:performance)",
+      "type": 2,
+      "tooltip": "Aliases: --advice:performance<BODY>Provide advice on improving performance. Currently provides TMU performance advice when TMU hardware support is enabled.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "--advice:performance=all"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DEFINE": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DEFINE",
+      "name": "Pre-define NAME (--define, -D)",
+      "type": 3,
+      "tooltip": "Aliases: --define, -D<BODY>Pre-define a symbol with the id 'NAME', optionally setting it's contents to 'value'.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": []
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.UNDEFINE": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.UNDEFINE",
+      "name": "Undefine NAME (--undefine, -U)",
+      "type": 3,
+      "tooltip": "Aliases: --undefine, -U<BODY>Undefine the symbol with the id 'NAME'.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": []
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DEBUGGING_MODEL": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DEBUGGING_MODEL",
+      "name": "Debugging model",
+      "type": 1,
+      "tooltip": "Debugging model<BODY><ITEM>(--symdebug:dwarf, -g) - Enable full symbolic DWARF debugging in the generated object or out file.<ITEM>(--symdebug:none) - Disable debug and suppress all symbolic debug information from being included in the generated object or out file.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DEBUGGING_MODEL.SYMDEBUG__DWARF"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DEBUGGING_MODEL._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DEBUGGING_MODEL.SYMDEBUG__DWARF": "Full symbolic debug (--symdebug:dwarf, -g)",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DEBUGGING_MODEL.SYMDEBUG__NONE": "Suppress all symbolic debug generation (--symdebug:none)"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SYMDEBUG__DWARF_VERSION": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SYMDEBUG__DWARF_VERSION",
+      "name": "Specify DWARF version (--symdebug:dwarf_version)",
+      "type": 1,
+      "tooltip": "Aliases: --symdebug:dwarf_version<BODY>Specify DWARF version.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SYMDEBUG__DWARF_VERSION._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SYMDEBUG__DWARF_VERSION._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SYMDEBUG__DWARF_VERSION.3": "3",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SYMDEBUG__DWARF_VERSION.4": "4"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.C_DIALECT": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.C_DIALECT",
+      "name": "C Dialect",
+      "type": 1,
+      "tooltip": "C Dialect<BODY><ITEM>(--c89) - Compile program in ANSI C89 mode.<ITEM>(--c99) - Compile program in C99 mode.<ITEM>(--c11) - Compile program in C11 mode.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.C_DIALECT._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.C_DIALECT._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.C_DIALECT.C89": "Compile program in ANSI C89 mode (--c89)",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.C_DIALECT.C99": "Compile program in C99 mode (--c99)",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.C_DIALECT.C11": "Compile program in C11 mode (--c11)"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.C___DIALECT": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.C___DIALECT",
+      "name": "C++ Dialect",
+      "type": 1,
+      "tooltip": "C++ Dialect<BODY><ITEM>(--c++03) - Compile program in C++03 mode.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.C___DIALECT._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.C___DIALECT._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.C___DIALECT.CPLUSPLUS03": "Compile program in C++03 mode (--c++03)"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.LANGUAGE_MODE": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.LANGUAGE_MODE",
+      "name": "Language mode",
+      "type": 1,
+      "tooltip": "Language mode<BODY><ITEM>(--relaxed_ansi, -pr) - Enable relaxed ANSI source parsing mode.<ITEM>(--strict_ansi, -ps) - Enable strict ANSI source parsing mode. Any source violating strict ANSI guidelines will generate a parsing error.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.LANGUAGE_MODE._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.LANGUAGE_MODE._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.LANGUAGE_MODE.RELAXED_ANSI": "Relaxed parsing (non-strict ANSI) (--relaxed_ansi, -pr)",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.LANGUAGE_MODE.STRICT_ANSI": "Strict ANSI mode (errors) (--strict_ansi, -ps)"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.EXCEPTIONS": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.EXCEPTIONS",
+      "name": "Enable C++ exception handling (--exceptions)",
+      "type": 0,
+      "tooltip": "Aliases: --exceptions<BODY>Enable C++ exception handling.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.RTTI": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.RTTI",
+      "name": "Support C++ run-time type information (--rtti, -rtti)",
+      "type": 0,
+      "tooltip": "Aliases: --rtti, -rtti<BODY>Support C++ run-time type information.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CPP_DEFAULT": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CPP_DEFAULT",
+      "name": "Treat C files as C++ files (--cpp_default, -fg)",
+      "type": 0,
+      "tooltip": "Aliases: --cpp_default, -fg<BODY>Treat C files as C++ files.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.EXTERN_C_CAN_THROW": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.EXTERN_C_CAN_THROW",
+      "name": "Allow extern C functions to propagate exceptions (--extern_c_can_throw)",
+      "type": 0,
+      "tooltip": "Aliases: --extern_c_can_throw<BODY>This option is only supported under EABI for table-driven exception handling (TDEH). This option is valid only when `--exceptions` is also present. This option allows a function defined in C++ with extern `C` linkage to propagate exceptions.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FLOAT_OPERATIONS_ALLOWED": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FLOAT_OPERATIONS_ALLOWED",
+      "name": "Floating point precision accepted by compiler (--float_operations_allowed)",
+      "type": 1,
+      "tooltip": "Aliases: --float_operations_allowed<BODY>Control the acceptable precision of floating point operations. The default is all.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FLOAT_OPERATIONS_ALLOWED._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FLOAT_OPERATIONS_ALLOWED._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FLOAT_OPERATIONS_ALLOWED.all": "all",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FLOAT_OPERATIONS_ALLOWED.32": "32",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FLOAT_OPERATIONS_ALLOWED.64": "64",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FLOAT_OPERATIONS_ALLOWED.none": "none"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CLA_DEFAULT": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CLA_DEFAULT",
+      "name": "Treat C files as CLA files (--cla_default)",
+      "type": 0,
+      "tooltip": "Aliases: --cla_default<BODY>Treat C files as CLA files.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PENDING_INSTANTIATIONS": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PENDING_INSTANTIATIONS",
+      "name": "Limit pending template instantiations (--pending_instantiations)",
+      "type": 2,
+      "tooltip": "Aliases: --pending_instantiations<BODY>The number of template instantiations that may be in progress at any given time. Use 0 to specify an unlimited number.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": ""
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PRINTF_SUPPORT": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PRINTF_SUPPORT",
+      "name": "Level of printf/scanf support required (--printf_support)",
+      "type": 1,
+      "tooltip": "Aliases: --printf_support<BODY>The printf and scanf families of functions are large because they provide complex formatting capabilities, which may not be required in typical embedded applications. Use this option to reduce code size by eliminating features. This option must be specified at link time.<ITEM>Use '--printf_support=nofloat' to exclude support for printing and scanning floating values. All format specifiers except %f, %F, %g, %G, %e, and %E are supported.<ITEM>Use '--printf_support=minimal' to exclude support for width and precision flags and all format specifiers except %%, %d %o, %c, %s, and %x.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PRINTF_SUPPORT._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PRINTF_SUPPORT._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PRINTF_SUPPORT.nofloat": "nofloat",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PRINTF_SUPPORT.minimal": "minimal",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PRINTF_SUPPORT.full": "full"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.STATIC_TEMPLATE_INSTANTIATION": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.STATIC_TEMPLATE_INSTANTIATION",
+      "name": "Do static early template instantiation (--static_template_instantiation)",
+      "type": 0,
+      "tooltip": "Aliases: --static_template_instantiation<BODY>All template entities are instantiated as needed in the file. The instantiations are given internal (static) linkage.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_MODE": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_MODE",
+      "name": "Mode",
+      "type": 1,
+      "tooltip": "In 'automatic' mode, CCS will implicitly use the parser-preprocessing options to generate source dependency-graph. In 'manual' mode, no dependency-graph is generated, and the user has full manual control over the preprocessing options.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_MODE.automatic"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_MODE.automatic": "automatic (default)",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_MODE.manual": "manual"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_ONLY": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_ONLY",
+      "name": "Preprocess only (--preproc_only, -ppo)",
+      "type": 0,
+      "tooltip": "Aliases: --preproc_only, -ppo<BODY>Only preprocess the source file(s) and then stop.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false,
+      "isDisabled": true
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_WITH_COMMENT": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_WITH_COMMENT",
+      "name": "Preprocess only; maintain comments (--preproc_with_comment, -ppc)",
+      "type": 0,
+      "tooltip": "Aliases: --preproc_with_comment, -ppc<BODY>Only preprocess the source file(s) and then stop; maintain source comments in the output.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false,
+      "isDisabled": true
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_WITH_COMPILE": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_WITH_COMPILE",
+      "name": "Continue compilation after using -pp<X> options (--preproc_with_compile, -ppa)",
+      "type": 0,
+      "tooltip": "Aliases: --preproc_with_compile, -ppa<BODY>This option instructs the compiler to additionally continue compilation of the source file (rather than exiting) after generating a pre-processing .pp output file such as those generated by -ppd (dependencies) -ppi (included files), or -ppm (macros).",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false,
+      "isDisabled": true
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_WITH_LINE": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_WITH_LINE",
+      "name": "Preprocess only; maintain line directives (--preproc_with_line, -ppl)",
+      "type": 0,
+      "tooltip": "Aliases: --preproc_with_line, -ppl<BODY>Only preprocess the source file(s) and then stop; maintain #line directives in the output..",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false,
+      "isDisabled": true
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_DEPENDENCY": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_DEPENDENCY",
+      "name": "Generate include file dependency information (--preproc_dependency, -ppd)",
+      "type": 2,
+      "tooltip": "Aliases: --preproc_dependency, -ppd<BODY>Generate a dependency list for the source file into the file <filename>.pp and then exit. Optionally, name the output file. The output will include all files included in the source file as well as any of the files included. Also see the -ppa option to continue compilation after generating the dependency list (similar to gcc).",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "browseType": 1,
+      "browseFilterPath": "${PROJECT_ROOT}",
+      "value": {
+        "raw": ""
+      },
+      "isDisabled": true
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_INCLUDES": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_INCLUDES",
+      "name": "Generate first-level include file list (--preproc_includes, -ppi)",
+      "type": 2,
+      "tooltip": "Aliases: --preproc_includes, -ppi<BODY>Generate an include list for the source file into the file <filename>.pp and then exit. Optionally, name the output file. The output will include only those files directly included by the source file. Also see the -ppa option to continue compilation after generating the include list (similar to gcc).",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "browseType": 1,
+      "browseFilterPath": "${PROJECT_ROOT}",
+      "value": {
+        "raw": ""
+      },
+      "isDisabled": true
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_MACROS": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_MACROS",
+      "name": "Generate list of pre- & user-defined macros (--preproc_macros, -ppm)",
+      "type": 2,
+      "tooltip": "Aliases: --preproc_macros, -ppm<BODY>Generate a list of predefined and user defined macros for the source file into the file <filename>.pp and then exit. Optionally, name the output file. The output will include only those files directly included by the source file. Also see the -ppa option to continue compilation after generating the macro list (similar to gcc).",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "browseType": 1,
+      "browseFilterPath": "${PROJECT_ROOT}",
+      "value": {
+        "raw": ""
+      },
+      "isDisabled": true
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DIAG_ERROR": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DIAG_ERROR",
+      "name": "Treat diagnostic <id> as error (--diag_error, -pdse)",
+      "type": 3,
+      "tooltip": "Aliases: --diag_error, -pdse<BODY>Treat diagnostic <id> as error.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": []
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DIAG_REMARK": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DIAG_REMARK",
+      "name": "Treat diagnostic <id> as remark (--diag_remark, -pdsr)",
+      "type": 3,
+      "tooltip": "Aliases: --diag_remark, -pdsr<BODY>Treat diagnostic <id> as remark.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": []
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DIAG_SUPPRESS": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DIAG_SUPPRESS",
+      "name": "Suppress diagnostic <id> (--diag_suppress, -pds)",
+      "type": 3,
+      "tooltip": "Aliases: --diag_suppress, -pds<BODY>Suppress diagnostic <id>.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": []
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DIAG_WARNING": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DIAG_WARNING",
+      "name": "Treat diagnostic <id> as warning (--diag_warning, -pdsw)",
+      "type": 3,
+      "tooltip": "Aliases: --diag_warning, -pdsw<BODY>Treat diagnostic <id> as warning.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": [
+        {
+          "raw": "225"
+        }
+      ]
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DIAG_WRAP": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DIAG_WRAP",
+      "name": "Wrap diagnostic messages (--diag_wrap)",
+      "type": 1,
+      "tooltip": "Aliases: --diag_wrap<BODY>Set diagnostic messages to wrap at 79 columns (on) or not (off). [deprecated]",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DIAG_WRAP.off"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DIAG_WRAP._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DIAG_WRAP.on": "on",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DIAG_WRAP.off": "off"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DISPLAY_ERROR_NUMBER": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DISPLAY_ERROR_NUMBER",
+      "name": "Emit diagnostic identifier numbers (--display_error_number, -pden)",
+      "type": 0,
+      "tooltip": "Aliases: --display_error_number, -pden<BODY>Emit the diagnostic identifier numbers along with diagnostic messages. These identifiers can be used with options such as -pds to suppress a specific diagnostic. [deprecated]",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": true
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.EMIT_WARNINGS_AS_ERRORS": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.EMIT_WARNINGS_AS_ERRORS",
+      "name": "Treat warnings as errors (--emit_warnings_as_errors, -pdew)",
+      "type": 0,
+      "tooltip": "Aliases: --emit_warnings_as_errors, -pdew<BODY>Treat warnings as errors.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ISSUE_REMARKS": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ISSUE_REMARKS",
+      "name": "Issue remarks (--issue_remarks, -pdr)",
+      "type": 0,
+      "tooltip": "Aliases: --issue_remarks, -pdr<BODY>Issue remarks, which are normally suppressed.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.NO_WARNINGS": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.NO_WARNINGS",
+      "name": "Suppress warnings (--no_warnings, -pdw)",
+      "type": 0,
+      "tooltip": "Aliases: --no_warnings, -pdw<BODY>Suppress all parser warnings.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SET_ERROR_LIMIT": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SET_ERROR_LIMIT",
+      "name": "Set error limit to <count> (--set_error_limit, -pdel)",
+      "type": 2,
+      "tooltip": "Aliases: --set_error_limit, -pdel<BODY>Set error limit to <count>.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": ""
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.VERBOSE_DIAGNOSTICS": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.VERBOSE_DIAGNOSTICS",
+      "name": "Verbose diagnostics (--verbose_diagnostics, -pdv)",
+      "type": 0,
+      "tooltip": "Aliases: --verbose_diagnostics, -pdv<BODY>Enable verbose diagnostic information from the parser, including the source line of the error and an indicator of the error position within the line.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.QUIET_LEVEL": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.QUIET_LEVEL",
+      "name": "Quiet Level",
+      "type": 1,
+      "tooltip": "Quiet Level<BODY><ITEM>(--verbose) - Display progress information and toolset version when executing.<ITEM>(--quiet, -q) - Suppress common compiler non-diagnostic output. Remarks, errors and warnings will still be generated, as well as feature specific status.<ITEM>(--super_quiet, -qq) - Suppress all compiler non-diagnostic output. Remarks, errors and warnings will still be generated.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.QUIET_LEVEL._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.QUIET_LEVEL._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.QUIET_LEVEL.VERBOSE": "Display banner and function progress information (--verbose)",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.QUIET_LEVEL.QUIET": "Quiet Mode (--quiet, -q)",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.QUIET_LEVEL.SUPER_QUIET": "Super Quiet Mode (--super_quiet, -qq)"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_FUNC_SUBSECTIONS": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_FUNC_SUBSECTIONS",
+      "name": "Place each function in a separate subsection (--gen_func_subsections, -mo)",
+      "type": 1,
+      "tooltip": "Aliases: --gen_func_subsections, -mo<BODY>Placing functions in subsections allows the linker to remove unused functions at link time. If the option is not specified, the default behavior for C28x is off. The default behavior for CLA is on.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_FUNC_SUBSECTIONS._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_FUNC_SUBSECTIONS._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_FUNC_SUBSECTIONS.on": "on",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_FUNC_SUBSECTIONS.off": "off"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_DATA_SUBSECTIONS": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_DATA_SUBSECTIONS",
+      "name": "Place structs and arrays in separate subsections (--gen_data_subsections)",
+      "type": 1,
+      "tooltip": "Aliases: --gen_data_subsections<BODY>Placing structs and arrays in subsections allows the linker to remove unused data at link time. For C28x, this can have a negative impact on optimizing dp loads, which can result in less efficient code. If the option is not specified, the default behavior is off.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_DATA_SUBSECTIONS._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_DATA_SUBSECTIONS._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_DATA_SUBSECTIONS.on": "on",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_DATA_SUBSECTIONS.off": "off"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ABI": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ABI",
+      "name": "Application binary interface [See 'General' page to edit] (--abi)",
+      "type": 1,
+      "tooltip": "Aliases: --abi<BODY>Specify an application binary interface.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ABI.coffabi"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ABI._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ABI.coffabi": "coffabi",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ABI.eabi": "eabi"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CLA_BACKGROUND_TASK": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CLA_BACKGROUND_TASK",
+      "name": "Specify if a CLA background task is in use (--cla_background_task)",
+      "type": 1,
+      "tooltip": "Aliases: --cla_background_task<BODY>If a CLA background task is being used, all CLA interrupts must save/restore all registers. If a background task is not being used, setting this option to off will reduce the overhead of CLA interrupts.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CLA_BACKGROUND_TASK._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CLA_BACKGROUND_TASK._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CLA_BACKGROUND_TASK.on": "on",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CLA_BACKGROUND_TASK.off": "off"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CLA_SIGNED_COMPARE_WORKAROUND": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CLA_SIGNED_COMPARE_WORKAROUND",
+      "name": "Workaround for CLA signed integer comparison (--cla_signed_compare_workaround)",
+      "type": 1,
+      "tooltip": "Aliases: --cla_signed_compare_workaround<BODY>The CLA signed integer comparison instruction (MCMP32) overflows if the difference is too large, such as when the inputs have opposite sign and are near the extreme values. This sets the status register incorrectly. When this option is on, the compiler will add code to work around the problem.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CLA_SIGNED_COMPARE_WORKAROUND._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CLA_SIGNED_COMPARE_WORKAROUND._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CLA_SIGNED_COMPARE_WORKAROUND.on": "on",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CLA_SIGNED_COMPARE_WORKAROUND.off": "off"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.NO_RPT": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.NO_RPT",
+      "name": "Don't generate RPT instructions (--no_rpt, -mi)",
+      "type": 0,
+      "tooltip": "Aliases: --no_rpt, -mi<BODY>Don't generate RPT instructions.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PROTECT_VOLATILE": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PROTECT_VOLATILE",
+      "name": "Pipeline protect volatiles by <nops> nops (C27x) [def: 2] (--protect_volatile, -mv)",
+      "type": 2,
+      "tooltip": "Aliases: --protect_volatile, -mv<BODY>Pipeline protect volatiles by <nops> nops (C27x) [def: 2].",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": ""
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.RAMFUNC": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.RAMFUNC",
+      "name": "Run functions from RAM (--ramfunc)",
+      "type": 1,
+      "tooltip": "Aliases: --ramfunc<BODY>Indicate that each function will be run out of RAM. Functions will be placed in RAM and optimized for RAM execution. Equivalent to specifying __attribute__((ramfunc)) on all functions in the translation units compiled with this option. For additional information, see http://processors.wiki.ti.com/index.php/Ramfunc_Attribute.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.RAMFUNC._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.RAMFUNC._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.RAMFUNC.on": "on",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.RAMFUNC.off": "off"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.RPT_THRESHOLD": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.RPT_THRESHOLD",
+      "name": "Specify max number of repetitions in a RPT instruction (--rpt_threshold) [0-256]",
+      "type": 2,
+      "tooltip": "Aliases: --rpt_threshold<BODY>Specify max number of repetitions in a RPT instruction.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": ""
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SILICON_ERRATA_FPU1_WORKAROUND": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SILICON_ERRATA_FPU1_WORKAROUND",
+      "name": "Workaround CPU-to-FPU register write (--silicon_errata_fpu1_workaround)",
+      "type": 1,
+      "tooltip": "Aliases: --silicon_errata_fpu1_workaround<BODY>A CPU-to-FPU register write cannot coincide with the execution phase of FRACF32, F32TOUI32, or UI16TOF32 instructions. When this option is on, the compiler will add five NOPs or non-conflicting instructions before these instructions can be used. NOTE: this is disabled by default if any of below options are set: --float_support=fpu64 --tmu_support --vcu_support=vcu2|vcrc.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SILICON_ERRATA_FPU1_WORKAROUND._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SILICON_ERRATA_FPU1_WORKAROUND._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SILICON_ERRATA_FPU1_WORKAROUND.on": "on",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SILICON_ERRATA_FPU1_WORKAROUND.off": "off"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SAT_REASSOC": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SAT_REASSOC",
+      "name": "Allow reassociation of sat arithmetic (--sat_reassoc)",
+      "type": 1,
+      "tooltip": "Aliases: --sat_reassoc<BODY>Set to on to allow reassociation of saturating arithmetic even in cases where the reassociation will cause saturation to occur differently.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SAT_REASSOC._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SAT_REASSOC._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SAT_REASSOC.on": "on",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SAT_REASSOC.off": "off"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PROGRAM_LEVEL_COMPILE": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PROGRAM_LEVEL_COMPILE",
+      "name": "Program mode compilation (--program_level_compile, -pm)",
+      "type": 0,
+      "tooltip": "Aliases: --program_level_compile, -pm<BODY>Enable program mode compilation.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CALL_ASSUMPTIONS": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CALL_ASSUMPTIONS",
+      "name": "Specify call assumptions when optimizing (--call_assumptions, -op)",
+      "type": 1,
+      "tooltip": "Aliases: --call_assumptions, -op<BODY>Specify assumptions to make about function calls when optimizing.<ITEM>Level 0 (-op0) indicates that the module has functions that are called from other modules.<ITEM>Level 1 (-op1) indicates that the module does not have functions that are called by other modules but has global variables that are modified in other modules.<ITEM>Level 2 (-op2) indicates that the module does not have functions that are called or globals that are modified by other modules.<ITEM>Level 3 (-op3) indicates that the module has functions that are called by other modules but does not have globals that are modified by other modules.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CALL_ASSUMPTIONS._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CALL_ASSUMPTIONS._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CALL_ASSUMPTIONS.0": "0",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CALL_ASSUMPTIONS.1": "1",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CALL_ASSUMPTIONS.2": "2",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CALL_ASSUMPTIONS.3": "3"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.AUTO_INLINE": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.AUTO_INLINE",
+      "name": "Specify threshold for automatic inlining (--auto_inline, -oi)",
+      "type": 2,
+      "tooltip": "Aliases: --auto_inline, -oi<BODY>Specify threshold for automatic inlining.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": ""
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DISABLE_INLINING": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DISABLE_INLINING",
+      "name": "Disable inlining (--disable_inlining)",
+      "type": 0,
+      "tooltip": "Aliases: --disable_inlining<BODY>Disables both automatic inlining and inlining based on the inline keyword. Functions can still be forced to inline by using the FUNC_ALWAYS_INLINE pragma.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OPT_FOR_SPACE": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OPT_FOR_SPACE",
+      "name": "Optimize for code size (--opt_for_space, -ms)",
+      "type": 0,
+      "tooltip": "Aliases: --opt_for_space, -ms<BODY>Optimize for code size.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ALIASED_VARIABLES": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ALIASED_VARIABLES",
+      "name": "Assume called funcs create hidden aliases (rare) (--aliased_variables, -ma)",
+      "type": 0,
+      "tooltip": "Aliases: --aliased_variables, -ma<BODY>Assume called funcs create hidden aliases (rare).",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ENTRY_HOOK": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ENTRY_HOOK",
+      "name": "Insert this call at entry to each function (--entry_hook)",
+      "type": 2,
+      "tooltip": "Aliases: --entry_hook<BODY>Insert this call at entry to each function.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": ""
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.EXIT_HOOK": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.EXIT_HOOK",
+      "name": "Insert this call at exit from each function (--exit_hook)",
+      "type": 2,
+      "tooltip": "Aliases: --exit_hook<BODY>Insert this call at exit from each function.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": ""
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ENTRY_PARM": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ENTRY_PARM",
+      "name": "Pass caller's name or address to entry hook (--entry_parm)",
+      "type": 1,
+      "tooltip": "Aliases: --entry_parm<BODY>Pass caller's name or address to entry hook.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ENTRY_PARM._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ENTRY_PARM._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ENTRY_PARM.name": "name",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ENTRY_PARM.address": "address",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ENTRY_PARM.none": "none"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.EXIT_PARM": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.EXIT_PARM",
+      "name": "Pass caller's name or address to exit hook (--exit_parm)",
+      "type": 1,
+      "tooltip": "Aliases: --exit_parm<BODY>Pass caller's name or address to exit hook.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.EXIT_PARM._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.EXIT_PARM._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.EXIT_PARM.name": "name",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.EXIT_PARM.address": "address",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.EXIT_PARM.none": "none"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.REMOVE_HOOKS_WHEN_INLINING": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.REMOVE_HOOKS_WHEN_INLINING",
+      "name": "Remove entry/exit hooks from inlined functions (--remove_hooks_when_inlining)",
+      "type": 0,
+      "tooltip": "Aliases: --remove_hooks_when_inlining<BODY>Remove the entry and exit hooks from the bodies of inlined functions.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_PROFILE_INFO": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_PROFILE_INFO",
+      "name": "Generate profile feedback data (--gen_profile_info)",
+      "type": 0,
+      "tooltip": "Aliases: --gen_profile_info<BODY>Instrument the object code that is generated for a compilation with path profiling information. The compiler will annotate the code that is generated for an application so that, when executed, the application can generate information about which code paths were executed and how often. This profile data can then be used by subsequent compiles to analyze code coverage or call graph information to assist with subsequent development.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ANALYZE": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ANALYZE",
+      "name": "Generate analysis info from profile data (--analyze)",
+      "type": 1,
+      "tooltip": "Aliases: --analyze<BODY>Generate analysis information about code coverage in the form of CSV files. This information can then be read and interpreted by other tools.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ANALYZE._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ANALYZE._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ANALYZE.codecov": "codecov"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ANALYZE_ONLY": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ANALYZE_ONLY",
+      "name": "Only generate analysis (--analyze_only)",
+      "type": 0,
+      "tooltip": "Aliases: --analyze_only<BODY>Generate analysis only; do not continue compilation. This option is used in combination with the --analyze option to instruct the compiler to halt the compilation after it has completed the generation of analysis information requested in the --analyze option.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.USE_PROFILE_INFO": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.USE_PROFILE_INFO",
+      "name": "Use profile feedback file(s) (--use_profile_info)",
+      "type": 3,
+      "tooltip": "Aliases: --use_profile_info<BODY>This option is used in combination with the --analyze option to generate analysis information about code coverage or call graph information in the form of CSV files. This information can then be read and interpreted by other tools. For example, the cache layout tool, clt6x, can be used to interpret the call graph information and produce a preferred function order that can be incorporated into the application link. The compiler can only generate one kind of analysis information for a given invocation of the compiler.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "browseType": 1,
+      "browseFilterPath": "${PROJECT_ROOT}",
+      "value": []
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.KEEP_ASM": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.KEEP_ASM",
+      "name": "Keep the generated assembly language (.asm) file (--keep_asm, -k)",
+      "type": 0,
+      "tooltip": "Aliases: --keep_asm, -k<BODY>Keep the generated assembly language (.asm) file.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ASM_LISTING": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ASM_LISTING",
+      "name": "Generate listing file (--asm_listing, -al)",
+      "type": 0,
+      "tooltip": "Aliases: --asm_listing, -al<BODY>Generate listing file.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SOURCE_INTERLIST": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SOURCE_INTERLIST",
+      "name": "Source interlist",
+      "type": 1,
+      "tooltip": "Source interlist<BODY><ITEM>(--src_interlist, -s) - Generate interlisted assembly file.<ITEM>(--c_src_interlist, -ss) - Generate C source interlisted assembly file.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SOURCE_INTERLIST._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SOURCE_INTERLIST._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SOURCE_INTERLIST.SRC_INTERLIST": "Generate interlisted assembly file (--src_interlist, -s)",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SOURCE_INTERLIST.C_SRC_INTERLIST": "Generate C source interlisted assembly file (--c_src_interlist, -ss)"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ASM_DEFINE": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ASM_DEFINE",
+      "name": "Pre-define assembly symbol NAME (--asm_define, -ad)",
+      "type": 3,
+      "tooltip": "Aliases: --asm_define, -ad<BODY>Pre-define the assembly symbol NAME, optionally setting its contents to 'value'.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": []
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ASM_UNDEFINE": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ASM_UNDEFINE",
+      "name": "Undefine assembly symbol NAME (--asm_undefine, -au)",
+      "type": 3,
+      "tooltip": "Aliases: --asm_undefine, -au<BODY>Undefine assembly symbol NAME.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": []
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ASM_CROSS_REFERENCE_LISTING": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ASM_CROSS_REFERENCE_LISTING",
+      "name": "Generate cross reference assembly listing file (--asm_cross_reference_listing)",
+      "type": 0,
+      "tooltip": "Aliases: --asm_cross_reference_listing<BODY>Generate cross reference assembly listing file.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ASM_DEPENDENCY": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ASM_DEPENDENCY",
+      "name": "Generate assembly dependency information (--asm_dependency, -apd)",
+      "type": 2,
+      "tooltip": "Aliases: --asm_dependency, -apd<BODY>Generate assembly dependency information. Optionally, name the assembly dependency file.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "browseType": 1,
+      "browseFilterPath": "${PROJECT_ROOT}",
+      "value": {
+        "raw": ""
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FLASH_PREFETCH_WARN": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.FLASH_PREFETCH_WARN",
+      "name": "Assembler warnings for F281X BF flash prefetch issue (--flash_prefetch_warn)",
+      "type": 0,
+      "tooltip": "Aliases: --flash_prefetch_warn<BODY>Assembler will issue a warning if a program data access instruction follows within 8 words of a BF/SBF instruction. As outlined in TMS320C281X/TMS320F281X DSP Silicon Errata document SPRZ193K, page 7, section titled 'Memory: Flash and OTP Prefetch Buffer Overflow' the flash prefetch buffer may overflow if this instruction sequence is executed from flash or OTP with the flash prefetch buffer enabled. Whether or not an overflow actually occurs depends on the instruction sequence, flash wait states and CPU pipeline stall. If an overflow occurs it will result in execution of invalid opcodes. Instructions that use program memory addressing include MAC/XMAC, DMAC/XMACD, QMACL, IMACL, PREAD/XPREAD, and PWRITE/XPWRITE.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_ASM": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PREPROC_ASM",
+      "name": "Preprocess assembly source, expand macros (--preproc_asm, -mx)",
+      "type": 0,
+      "tooltip": "Aliases: --preproc_asm, -mx<BODY>Preprocess assembly source, expand macros.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ASM_FILE": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ASM_FILE",
+      "name": "File is an assembly file (default for .asm) (--asm_file, -fa)",
+      "type": 3,
+      "tooltip": "Aliases: --asm_file, -fa<BODY>File is an assembly file (default for .asm).",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "browseType": 1,
+      "browseFilterPath": "${PROJECT_ROOT}",
+      "value": []
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.C_FILE": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.C_FILE",
+      "name": "File is a C file (default for .c/no ext) (--c_file, -fc)",
+      "type": 3,
+      "tooltip": "Aliases: --c_file, -fc<BODY>File is a C file (default for .c/no ext).",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "browseType": 1,
+      "browseFilterPath": "${PROJECT_ROOT}",
+      "value": []
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CPP_FILE": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CPP_FILE",
+      "name": "File is a C++ file (default for .C .cpp .cc) (--cpp_file, -fp)",
+      "type": 3,
+      "tooltip": "Aliases: --cpp_file, -fp<BODY>File is a C++ file (default for .C .cpp .cc).",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "browseType": 1,
+      "browseFilterPath": "${PROJECT_ROOT}",
+      "value": []
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OBJ_FILE": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OBJ_FILE",
+      "name": "File is an object file (default for .obj) (--obj_file, -fo)",
+      "type": 3,
+      "tooltip": "Aliases: --obj_file, -fo<BODY>File is an object file (default for .obj).",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "browseType": 1,
+      "browseFilterPath": "${PROJECT_ROOT}",
+      "value": []
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DIRECTORY_MODE": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DIRECTORY_MODE",
+      "name": "Mode",
+      "type": 1,
+      "tooltip": "In 'automatic' mode, CCS will generate object files in the project's build-directory, and will automatically create sub-directories to reflect the source-file directory structure. In 'assisted manual' mode, the user can specify the target directory for object files, but CCS will automatically create sub-directories to reflect the source-file directory structure. In 'strict manual' mode, the user has full manual control over the target directory for object files.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DIRECTORY_MODE.automatic"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DIRECTORY_MODE.automatic": "automatic (default)",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DIRECTORY_MODE.manual": "assisted manual",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.DIRECTORY_MODE.manual_strict": "strict manual"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ASM_DIRECTORY": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ASM_DIRECTORY",
+      "name": "Assembly file directory (default is .) (--asm_directory, -fs)",
+      "type": 2,
+      "tooltip": "Aliases: --asm_directory, -fs<BODY>Assembly file directory (default is .).",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "browseType": 2,
+      "browseFilterPath": "${PROJECT_BUILD_DIR}",
+      "value": {
+        "raw": ""
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.LIST_DIRECTORY": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.LIST_DIRECTORY",
+      "name": "Listing/xref file directory (default is .obj dir) (--list_directory, -ff)",
+      "type": 2,
+      "tooltip": "Aliases: --list_directory, -ff<BODY>Listing/xref file directory (default is .obj dir).",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "browseType": 2,
+      "browseFilterPath": "${PROJECT_BUILD_DIR}",
+      "value": {
+        "raw": ""
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OBJ_DIRECTORY": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OBJ_DIRECTORY",
+      "name": "Object file directory (default is .) (--obj_directory, -fr)",
+      "type": 2,
+      "tooltip": "Aliases: --obj_directory, -fr<BODY>Object file directory (default is .).",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "browseType": 2,
+      "browseFilterPath": "${PROJECT_BUILD_DIR}",
+      "value": {
+        "raw": ""
+      },
+      "isDisabled": true
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OUTPUT_FILE": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OUTPUT_FILE",
+      "name": "Compilation output file name, can override --obj_directory (--output_file, -fe)",
+      "type": 2,
+      "tooltip": "Aliases: --output_file, -fe<BODY>Compilation output file name, can override --obj_directory.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "browseType": 1,
+      "browseFilterPath": "${PROJECT_BUILD_DIR}",
+      "value": {
+        "raw": ""
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PP_DIRECTORY": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PP_DIRECTORY",
+      "name": "Preprocessor file directory (default is .) (--pp_directory)",
+      "type": 2,
+      "tooltip": "Aliases: --pp_directory<BODY>Place preprocessor output files in specified directory. The directory must exist prior to compiler invocation.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "browseType": 2,
+      "browseFilterPath": "${PROJECT_BUILD_DIR}",
+      "value": {
+        "raw": ""
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.TEMP_DIRECTORY": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.TEMP_DIRECTORY",
+      "name": "Temporary file directory (default is .) (--temp_directory, -ft)",
+      "type": 2,
+      "tooltip": "Aliases: --temp_directory, -ft<BODY>Temporary file directory (default is .).",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "browseType": 2,
+      "browseFilterPath": "${PROJECT_BUILD_DIR}",
+      "value": {
+        "raw": ""
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ASM_EXTENSION": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.ASM_EXTENSION",
+      "name": "Extension for assembly files (default is .asm) (--asm_extension, -ea)",
+      "type": 2,
+      "tooltip": "Aliases: --asm_extension, -ea<BODY>Extension for assembly files (default is .asm).",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": ""
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.C_EXTENSION": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.C_EXTENSION",
+      "name": "Extension for C files (default is .c) (--c_extension, -ec)",
+      "type": 2,
+      "tooltip": "Aliases: --c_extension, -ec<BODY>Extension for C files (default is .c).",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": ""
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CPP_EXTENSION": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CPP_EXTENSION",
+      "name": "Extension for C++ files (default is .cpp) (--cpp_extension, -ep)",
+      "type": 2,
+      "tooltip": "Aliases: --cpp_extension, -ep<BODY>Extension for C++ files (default is .cpp).",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": ""
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.LISTING_EXTENSION": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.LISTING_EXTENSION",
+      "name": "Extension for listing files (default is .lst) (--listing_extension, -es)",
+      "type": 2,
+      "tooltip": "Aliases: --listing_extension, -es<BODY>Extension for listing files (default is .lst).",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": ""
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OBJ_EXTENSION": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.OBJ_EXTENSION",
+      "name": "Extension for object files (default is .obj) (--obj_extension, -eo)",
+      "type": 2,
+      "tooltip": "Aliases: --obj_extension, -eo<BODY>Extension for object files (default is .obj).",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": ""
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CMD_FILE": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CMD_FILE",
+      "name": "Read options from specified file (--cmd_file, -@)",
+      "type": 3,
+      "tooltip": "Aliases: --cmd_file, -@<BODY>Read additional compile options the specified filename.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "browseType": 1,
+      "browseFilterPath": "${PROJECT_ROOT}",
+      "value": []
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CHECK_MISRA": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.CHECK_MISRA",
+      "name": "Enable checking of MISRA-C:2004 rules (--check_misra)",
+      "type": 2,
+      "tooltip": "Aliases: --check_misra<BODY>Enable verification of the MISRA-C:2004 rules, 'Guidelines for the use of the C language in critical systems.' For information on MISRA-C, see http://www.misra.org.uk. MISRA and MISRA-C are trademarks of MIRA Ltd.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": ""
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.MISRA_ADVISORY": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.MISRA_ADVISORY",
+      "name": "Set severity of MISRA 'advisory' rule class (--misra_advisory)",
+      "type": 1,
+      "tooltip": "Aliases: --misra_advisory<BODY>Set diagnostic severity level for the MISRA advisory class of rules. See the --check_misra option for further information.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.MISRA_ADVISORY._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.MISRA_ADVISORY._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.MISRA_ADVISORY.error": "error",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.MISRA_ADVISORY.warning": "warning",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.MISRA_ADVISORY.remark": "remark",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.MISRA_ADVISORY.suppress": "suppress"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.MISRA_REQUIRED": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.MISRA_REQUIRED",
+      "name": "Set severity of MISRA 'required' rule class (--misra_required)",
+      "type": 1,
+      "tooltip": "Aliases: --misra_required<BODY>Set the diagnostic severity level for the MISRA required class of rules. See the --check_misra option for further information.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.MISRA_REQUIRED._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.MISRA_REQUIRED._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.MISRA_REQUIRED.error": "error",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.MISRA_REQUIRED.warning": "warning",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.MISRA_REQUIRED.remark": "remark",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.MISRA_REQUIRED.suppress": "suppress"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_CROSS_REFERENCE_LISTING": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_CROSS_REFERENCE_LISTING",
+      "name": "Output cross reference listing to .crl file (--gen_cross_reference_listing)",
+      "type": 0,
+      "tooltip": "Aliases: --gen_cross_reference_listing<BODY>Generates a listing file with information on where symbols are referenced and defined. A .crl file will be created for every source file.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_OPT_INFO": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_OPT_INFO",
+      "name": "Generate optimizer information file at level [0-2] (--gen_opt_info, -on)",
+      "type": 1,
+      "tooltip": "Aliases: --gen_opt_info, -on<BODY>Set the optimizer information file level, or disable with 0. Level 1 includes basic information. Level 2 includes detailed information. The file will be created in the assembly directory if a custom asm directory is specified on the command line otherwise it will be created in the object file directory.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_OPT_INFO._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_OPT_INFO._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_OPT_INFO.0": "0",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_OPT_INFO.1": "1",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_OPT_INFO.2": "2"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_PREPROCESSOR_LISTING": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.GEN_PREPROCESSOR_LISTING",
+      "name": "Output preprocessor listing to .rl file (--gen_preprocessor_listing)",
+      "type": 0,
+      "tooltip": "Aliases: --gen_preprocessor_listing<BODY>Generates a listing file with information about the preprocessing output. One of the useful features is being able to compare lines before and after preprocessing has occurred. A .rl file will be generated for every source file.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": false
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SECTION_SIZES": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SECTION_SIZES",
+      "name": "Output section size summary information (--section_sizes)",
+      "type": 1,
+      "tooltip": "Aliases: --section_sizes<BODY>Output section size summary information for code, const, and data.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SECTION_SIZES._none"
+      },
+      "applicableValues": {
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SECTION_SIZES._none": "",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SECTION_SIZES.on": "on",
+        "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.SECTION_SIZES.off": "off"
+      }
+    },
+    "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PARALLEL": {
+      "id": "com.ti.ccstudio.buildDefinitions.C2000_20.2.compilerID.PARALLEL",
+      "name": "Allow parallel compilation up to this many threads (--parallel)",
+      "type": 2,
+      "tooltip": "Aliases: --parallel<BODY>Allows the compiler to use multiple threads, which can speed up compilation, especially with -o4.",
+      "toolId": "com.ti.ccstudio.buildDefinitions.C2000_20.2.exe.compilerDebug.1595627440",
+      "value": {
+        "raw": ""
+      }
+    }
+  }
+}
